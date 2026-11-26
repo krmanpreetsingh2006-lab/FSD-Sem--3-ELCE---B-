@@ -1,0 +1,7 @@
+{
+    "username": "John Doe",
+    "location": "California",
+    "role": "Software Developer",
+    "Skills": ["JS","HTML","CSS","React"]
+
+}

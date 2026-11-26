@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Book1", "price": 30 },
+  { "id": 2, "name": "Book2", "price": 40 },
+  { "id": 3, "name": "Book3", "price": 70 },
+  { "id": 4, "name": "Book4", "price": 140 },
+  { "id": 5, "name": "Book5", "price": 35 }
+]
