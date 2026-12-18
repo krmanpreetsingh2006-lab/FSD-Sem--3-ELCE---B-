@@ -5,4 +5,5 @@ function isVote(age) {
     console.log("You are not eligible to vote.");
   }
 }
-isVote(24);
+isVote(16);
+isVote(18);
