@@ -1,9 +1,9 @@
 import fs from 'fs'
 
-// fs.readStream = fs.createReadStream("notes.txt",(chunk)=>{
-//     console.log("Data Received: ");
-//     console.log(chunk);
-// })
+fs.readStream = fs.createReadStream("notes.txt",(chunk)=>{
+    console.log("Data Received: ");
+    console.log(chunk);
+})
 
 const readStream = fs.createReadStream("notes.txt")
 readStream.on("data",(chunk)=>{
